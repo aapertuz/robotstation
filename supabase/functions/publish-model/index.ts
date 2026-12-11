@@ -90,7 +90,7 @@ Deno.serve(async (req: Request) => {
     .from(BUCKET)
     .upload(storagePath, glbBuffer, {
       contentType: "model/gltf-binary",
-      cacheControl: "public, max-age=31536000, immutable",
+      cacheControl: "31536000, immutable",
       upsert: false,
     });
 
